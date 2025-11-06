@@ -1,0 +1,142 @@
+.super-top-line {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    padding: 0.5rem 1rem;
+  }
+  
+  .main-logo {
+    width: 10%;
+    height: 10%;
+    border-radius: 8px;
+    margin-right: 40px;
+  }
+  
+  .button-row {
+    display: flex;
+    gap: 0.4rem;
+    margin-right: 80px;
+  }
+  
+  .button {
+    background: none;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 6px 10px;
+  }
+  
+  .arrow {
+    display: inline-block;
+    transform: scale(1.5);
+    vertical-align: middle;
+  }
+  
+  .mini-logos {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin-right: 120px;
+  }
+  
+  .mini-logos img {
+    width: 25px;
+    height: 25px;
+    border-radius: 3px;
+  }
+  
+  .top-table {
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 0.8rem;
+    text-align: center;
+    position: relative;
+    top: -10px;
+  }
+  
+  .top-table td {
+    padding: 0.2rem 0.4rem;
+    border: none;
+    white-space: nowrap;
+  }
+  
+  .top-table tr:last-child td {
+    padding-top: 0.6rem;
+  }
+  
+  .up-text {
+    font-size: 16px;
+  }
+  
+  .under-text {
+    font-size: 32px;
+  }
+  
+  footer {
+    background-color: #490ffa;
+    display: flex;
+    color: white;
+    border-radius: 20px;
+  }
+  
+  .footer-logo {
+    width: 40%;
+    height: 40%;
+  }
+  
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    align-items: start;
+  }
+  
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .a1 {
+    color: white;
+  }
+  
+  .page-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .dot.active {
+    background-color: #ffe600;
+  }
+  
+  .dot:hover {
+    background-color: #532cfe;
+  }
+  
+  .fon-content {
+    background-image: url("fon.png");
+    color: white;
+    border-radius: 20px;
+  }
+  
+  .content-button {
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: #ffe600;
+  }
+  
